@@ -1,0 +1,12 @@
+{
+  "name": "design-patterns-code-examples",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.25.0",
+  "scripts": {
+    "dev:memento": "pnpm --filter memento-design-pattern dev",
+    "build:memento": "pnpm --filter memento-design-pattern build",
+    "preview:memento": "pnpm --filter memento-design-pattern preview"
+  }
+}
+
